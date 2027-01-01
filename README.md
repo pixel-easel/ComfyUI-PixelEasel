@@ -2,6 +2,8 @@
 
 **GNM Studio: change the acting in a video, inside ComfyUI.**
 
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/pixeleasel)
+
 ![He shouts, the 3D head sends a kiss, and the new video does the same](docs/images/hero.gif)
 
 Connect a video and the node reads the face. Click a moment, click another expression, and you get a clean 3D head video with the new acting. Use it to guide a video model, or take the depth, normal and landmark maps.
@@ -85,6 +87,12 @@ They need only this pack and ComfyUI's own nodes.
 - Long clips and big pictures need a lot of memory, most of all with all maps connected. Use a shorter part, fewer frames per second or a smaller *longest side*.
 
 Something doesn't work? [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)
+
+## Support
+
+If this node pack helps your work, you can support future updates here:
+
+<a href="https://buymeacoffee.com/pixeleasel" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
 ## License
 
